@@ -1,0 +1,49 @@
+header{
+   
+    font-size: 40px;
+    background-color: aquamarine;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: cadetblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.tabel-1{
+    background-color: bisque;
+    height: 300px;
+    width: 600px;
+    font-size: 30px;
+    border-style: solid;
+    border-width: 10px;
+    font-style: italic;
+    border-color: black;
+}
+#cel-1{
+    background-color: blueviolet;
+}
+#cel-3{
+    background-color: olive;
+}
+#cel-5{
+    background-color: greenyellow;
+}
+#cel-7{
+    background-color: violet;
+}
+#cel-9{
+    background-color: yellow;
+}
+#cel-11{
+    background-color: orangered;
+}
+#cel-13{
+    background-color: blue;
+}
+#cel-15{
+    background-color: whitesmoke;
+}
+footer{
+    background-color: brown;
+    font-size: 50px;
+    font-family: fantasy;
+}
